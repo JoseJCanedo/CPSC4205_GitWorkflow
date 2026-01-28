@@ -1,6 +1,7 @@
 name = "John Doe"
 major = "Information Technology"
 graduation_year = 2025
+email = "patel_sakshi1@students.columbusstate.edu
 
 print("==========================================")
 print("       STUDENT INFORMATION CARD")
