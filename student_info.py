@@ -4,7 +4,7 @@
 name = "Sakshi Patel"
 major = "Information Technology"
 graduation_year = 2025
-email = "patel_sakshi1@students.columbusstate.edu
+email = "patel_sakshi1@students.columbusstate.edu"
 hometown = "Columbus, Georgia"
 favorite_course = "Database Management Systems"
 
