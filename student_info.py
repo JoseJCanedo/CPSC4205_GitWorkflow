@@ -1,4 +1,4 @@
-name = "John Doe"
+name = "Sakshi Patel"
 major = "Information Technology"
 graduation_year = 2025
 email = "patel_sakshi1@students.columbusstate.edu
