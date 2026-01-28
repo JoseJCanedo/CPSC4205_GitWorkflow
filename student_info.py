@@ -3,6 +3,7 @@ major = "Information Technology"
 graduation_year = 2025
 email = "patel_sakshi1@students.columbusstate.edu
 hometown = "Columbus, Georgia"
+favorite_course = "Database Management Systems"
 
 print("==========================================")
 print("       STUDENT INFORMATION CARD")
@@ -12,4 +13,5 @@ print(f"Major: {major}")
 print(f"Graduation Year: {graduation_year}")
 print(f"Email: {email}")
 print(f"Hometown: {hometown}")
+print(f"Favorite Course: {favorite_course}")
 print("==========================================")
