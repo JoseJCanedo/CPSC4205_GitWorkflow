@@ -1,11 +1,12 @@
-name = "John Doe"
+# Student Information Card
+
+name = "Bryston Buggs"
 major = "Information Technology"
 graduation_year = 2025
+email = "buggs_bryston@colstate.view.usg.edu"
 
-print("==========================================")
-print("       STUDENT INFORMATION CARD")
-print("==========================================")
-print(f"Name: {name}")
-print(f"Major: {major}")
-print(f"Graduation Year: {graduation_year}")
-print("==========================================")
+print("Name:", name)
+print("Major:", major)
+print("Graduation Year:", graduation_year)
+print(f"Email: {email}")
+
