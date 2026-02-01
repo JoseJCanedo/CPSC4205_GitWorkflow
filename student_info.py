@@ -7,10 +7,13 @@ email = "buggs_bryston@colstate.view.usg.edu"
 hometown = "Columbus, Georgia"
 favorite_course = "Database Design"
 
-print("Name:", name)
-print("Major:", major)
-print("Graduation Year:", graduation_year)
+print("----- Student Profile -----")
+print(f"Name: {name}")
+print(f"Major: {major}")
+print(f"Graduation Year: {graduation_year}")
 print(f"Email: {email}")
 print(f"Hometown: {hometown}")
 print(f"Favorite Course: {favorite_course}")
+print("---------------------------")
+
 
