@@ -1,11 +1,23 @@
-name = "John Doe"
-major = "Information Technology"
-graduation_year = 2025
+# Student Information Card
+# This program displays a formatted profile card with student details
+# including name, major, graduation year, contact info, and interests
 
-print("==========================================")
+# Student personal information
+name = "Jennifer Jackson"
+major = "Information Technology"
+graduation_year = 2026
+email = "jennifer.jackson3@columbusstate.edu"
+hometown = "Augusta, Ga"
+favoriteHobby = "Cooking"
+
+#Print Student personal information
+print("="*40)
 print("       STUDENT INFORMATION CARD")
-print("==========================================")
-print(f"Name: {name}")
-print(f"Major: {major}")
-print(f"Graduation Year: {graduation_year}")
-print("==========================================")
+print("="*40)
+print(f"Name: {name}\n")
+print(f"Major: {major}\n")
+print(f"Graduation Year: {graduation_year}\n")
+print(f"📧Email: {email}\n")
+print(f"🏠Hometown: {hometown}\n")
+print(f"🍳Favorite Hobby: {favoriteHobby}\n")
+print("="*40)
